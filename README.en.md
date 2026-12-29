@@ -47,6 +47,8 @@ Everyone can read what you write here, so leave out phone numbers and personal d
 
 - [**Yumnak Calendar**](https://github.com/01Blob/taqwim-yamnak/blob/main/README.en.md): Hijri and Gregorian dates, prayer times and reminders
 - [**Dawam AI**](https://github.com/01Blob/dawam/blob/main/README.en.md): When is your next shift? Do you work on Eid?
+- [**Neon Calculator**](https://github.com/01Blob/neon-calculator/blob/main/README.en.md): Discounts, VAT and installments, answered as you type
+- [**Bila Hifz**](https://github.com/01Blob/bila-hifz/blob/main/README.en.md): Message any WhatsApp number without saving it
 
 ## Find us
 
