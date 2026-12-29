@@ -1,0 +1,27 @@
+name: "💡 فكرة"
+description: "اقترح شيئاً في راصد"
+title: "فكرة: "
+labels: ["فكرة"]
+body:
+  - type: markdown
+    attributes:
+      value: "اكتب فكرتك بكلامك، ولا يلزمك أي خبرة تقنية. ما تكتبه هنا يراه الجميع."
+  - type: textarea
+    id: idea
+    attributes:
+      label: "ما فكرتك؟"
+      placeholder: "مثال: أبغى زراً يعيد آخر شيء سويته"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: "أين تراها؟"
+      options:
+        - "الصاعد"
+        - "الجديد"
+        - "متابعتي"
+        - "مواقع مفيدة"
+        - "مكان آخر أو لا أعرف"
+    validations:
+      required: false

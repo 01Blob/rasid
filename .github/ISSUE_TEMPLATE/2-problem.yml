@@ -1,0 +1,37 @@
+name: "🐞 مشكلة"
+description: "شيء لا يعمل كما يجب"
+title: "مشكلة: "
+labels: ["مشكلة"]
+body:
+  - type: markdown
+    attributes:
+      value: "ما تكتبه هنا يراه الجميع، فلا تكتب رقم جوالك، وغطِّ بياناتك في الصور."
+  - type: textarea
+    id: what
+    attributes:
+      label: "ماذا حصل، وماذا كنت تعمل قبلها؟"
+      placeholder: "مثال: ضغطت حفظ وما صار شيء"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: "أين حصلت؟"
+      options:
+        - "الصاعد"
+        - "الجديد"
+        - "متابعتي"
+        - "مواقع مفيدة"
+        - "مكان آخر أو لا أعرف"
+    validations:
+      required: false
+  - type: dropdown
+    id: device
+    attributes:
+      label: "على أي جهاز؟"
+      options:
+        - "جوال أندرويد"
+        - "آيفون أو آيباد"
+        - "كمبيوتر"
+    validations:
+      required: false
